@@ -47,8 +47,8 @@ errorprone-annotations = { module = "com.google.errorprone:error_prone_annotatio
 
 androidx-slice-core = { module = "androidx.slice:slice-core", version = "1.1.0-alpha02" }
 androidx-appfunctions-service = { module = "androidx.appfunctions:appfunctions-service", version = "1.0.0-alpha09" }
-androidx-appfunctions = { module = "androidx.appfunctions:appfunctions", version = "1.1.0-alpha02" }
-androidx-appfunctions-compiler = { module = "androidx.appfunctions:appfunctions-compiler", version = "1.1.0-alpha02" }
+androidx-appfunctions = { module = "androidx.appfunctions:appfunctions", version = "1.0.0-alpha12" }
+androidx-appfunctions-compiler = { module = "androidx.appfunctions:appfunctions-compiler", version = "1.0.0-alpha12" }
 androidx-graphics-shapes = { module = "androidx.graphics:graphics-shapes", version = "1.1.0" }
 
 desugar-jdk-libs = { module = "com.android.tools:desugar_jdk_libs", version = "2.1.5" }
