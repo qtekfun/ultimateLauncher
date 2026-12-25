@@ -3,7 +3,7 @@ agp = "9.5.3"
 kotlin = "2.5.0"
 ksp = "2.3.16"
 dagger = "2.61"
-composeBom = "2026.09.00"
+composeBom = "2026.12.00"
 protobufPlugin = "0.10.1"
 protobuf = "4.37.1"
 coroutines = "1.11.0"
@@ -30,7 +30,7 @@ compose-ui = { module = "androidx.compose.ui:ui" }
 compose-ui-graphics = { module = "androidx.compose.ui:ui-graphics" }
 compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 compose-foundation = { module = "androidx.compose.foundation:foundation" }
-compose-material3 = { module = "androidx.compose.material3:material3", version = "1.5.0-alpha29" }
+compose-material3 = { module = "androidx.compose.material3:material3", version = "1.6.0-alpha03" }
 compose-material-icons = { module = "androidx.compose.material:material-icons-extended" }
 compose-runtime = { module = "androidx.compose.runtime:runtime" }
 compose-runtime-livedata = { module = "androidx.compose.runtime:runtime-livedata" }
@@ -47,8 +47,8 @@ errorprone-annotations = { module = "com.google.errorprone:error_prone_annotatio
 
 androidx-slice-core = { module = "androidx.slice:slice-core", version = "1.1.0-alpha02" }
 androidx-appfunctions-service = { module = "androidx.appfunctions:appfunctions-service", version = "1.0.0-alpha09" }
-androidx-appfunctions = { module = "androidx.appfunctions:appfunctions", version = "1.0.0-alpha12" }
-androidx-appfunctions-compiler = { module = "androidx.appfunctions:appfunctions-compiler", version = "1.0.0-alpha12" }
+androidx-appfunctions = { module = "androidx.appfunctions:appfunctions", version = "1.1.0-alpha02" }
+androidx-appfunctions-compiler = { module = "androidx.appfunctions:appfunctions-compiler", version = "1.1.0-alpha02" }
 androidx-graphics-shapes = { module = "androidx.graphics:graphics-shapes", version = "1.1.0" }
 
 desugar-jdk-libs = { module = "com.android.tools:desugar_jdk_libs", version = "2.1.5" }
